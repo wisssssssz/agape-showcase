@@ -1,0 +1,42 @@
+:root {
+    --color-paper: #fbf9f2;
+    --color-paper-2: #f1ede2;
+    --color-paper-3: #e9edf6;
+    --color-image-mat: #e6dfcd;
+    --color-ink: #0c1e4f;
+    --color-ink-2: #36435c;
+    --color-muted: #4b5870;
+    --color-rule: #d4d4ca;
+    --color-accent: #0a2d7a;
+    --color-accent-ink: #fbf9f2;
+    --color-accent-hover: #0c1e4f;
+    --color-focus: #0d3b9e;
+    --color-gold: #fbbf24;
+    --color-dark: #0b2460;
+    --color-dark-text: #dce6ff;
+    --color-dark-rule: #4d6292;
+    --color-overlay: rgb(12 30 79 / 56%);
+    --color-clear: transparent;
+
+    --font-display: Georgia, "Times New Roman", serif;
+    --font-body: Nunito, "Segoe UI", system-ui, sans-serif;
+    --font-brand: Fredoka, var(--font-body);
+    --display-weight: 400;
+    --tracking-display: -0.045em;
+    --text-sm: 0.875rem;
+    --text-md: 1rem;
+    --text-lead: clamp(1.125rem, 0.4vw + 1rem, 1.375rem);
+    --text-title: clamp(1.45rem, 1.1vw + 0.85rem, 2rem);
+    --text-section: clamp(2.35rem, 4.3vw + 0.5rem, 4.35rem);
+    --text-display: clamp(3.7rem, 7vw + 0.35rem, 7.125rem);
+
+    --container: 86rem;
+    --gutter: clamp(1.25rem, 4vw, 3.5rem);
+    --gap-columns: clamp(1.15rem, 2.5vw, 2.25rem);
+    --section-space: clamp(4rem, 7.5vw, 7rem);
+    --space-3xl: 6rem;
+    --header-height: 4.75rem;
+    --control-height: 3rem;
+    --radius-control: 0.25rem;
+    --z-sticky-nav: 10;
+}

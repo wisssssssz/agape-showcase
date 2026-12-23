@@ -1,0 +1,41 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "School prospectus",
+  "theme": "brand",
+  "axes": [
+   "light",
+   "roman-serif",
+   "chromatic-blue"
+  ],
+  "hero": "Stage",
+  "nav": "Three-part masthead",
+  "footer": "Colophon",
+  "imagery": "School-event photographs",
+  "photos": [
+   "images/3.jpg",
+   "images/1.jpg",
+   "images/2.jpg",
+   "images/4.jpg",
+   "images/5.jpg"
+  ],
+  "entry": "Enrollment in the hero and admissions band",
+  "fingerprint": "school prospectus / stage / three-part / colophon / photographs / enrollment",
+  "sections": [
+   "Photographic hero",
+   "Mission and scripture",
+   "Program directory",
+   "School values",
+   "Event gallery",
+   "Enrollment",
+   "Contact and visiting details",
+   "Footer"
+  ],
+  "signature": "Agape students on their graduation stage",
+  "waived": [],
+  "prompt": "Revamp the Agape Boracay Academy website with a professional visual design.",
+  "date": "2026-12-23"
+ }
+]
